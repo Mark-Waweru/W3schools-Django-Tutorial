@@ -1,0 +1,43 @@
+# =========================
+# Python / Django
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# =========================
+# Database
+# =========================
+db.sqlite3
+
+# =========================
+# Django collected static files
+# =========================
+productionfiles/
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.env/
+.env.*
+.venv/
+
+# =========================
+# Django local settings (if added later)
+# =========================
+settings_local.py
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

@@ -1,0 +1,13 @@
+{% extends "master.html" %}
+
+{% block title %}
+	Details about {{ member.firstName }} {{ member.lastName }}
+{% endblock %}
+
+{% block content %}
+	<div class="mycard">
+		<h1>{{ member.firstName }} {{ member.lastName }}</h1>
+		<p>Phone: {{ member.phone }}</p>
+		<p>Member since: {{ member.joined_date }}</p>
+	</div>
+{% endblock %}
